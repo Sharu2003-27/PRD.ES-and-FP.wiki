@@ -16,6 +16,7 @@ PRD for JS Basics_HW_4
 promise
 .then(result => console.log(result))
 .catch(error => console.log(error))```
+
 4. Handle asynchronous code cleanly
 5. Avoid callback hell
 6. Used in APIs, fetch, database calls, timers
